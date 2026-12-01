@@ -1,100 +1,274 @@
-<!DOCTYPE html>
-<html lang="en">
+    <!DOCTYPE html>
+    <html lang="en">
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of April Soe Naing, showcasing skillsets for business and data anlysis, academic milestones accomplished across Business IT and project managments">
-  <title>April Soe Naing | Portfolio</title>
-  <!--Font styling for the Web Page-->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <!--CSS styling for the Web Page-->
-  <style>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of April Soe Naing, showcasing skillsets for business and data anlysis, academic milestones accomplished across Business IT and project managments">
+    <title>April Soe Naing | Portfolio</title>
+    <!--Font styling for the Web Page-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!--CSS styling for the Web Page-->
+    <style>
     /*Color Theme Setting*/
     :root{
-      --navy: #16232f;
-      --gold: #c3975a;
-      --white:#ffffff;
-      --text: #1c2630;
-      --page: #f6f4ee;
-      --muted: #5c6b78;
-      --border:#e3ded2;
-      --heading-font: Georgia, serif;
-      --body-font: Arial,sans-serif;
+        --navy: #16232f;
+        --navy-light: #20323f;
+        --gold: #c3975a;
+        --gold-light: #e9d4ab;
+        --white:#ffffff;
+        --teal: #5f8f88;
+        --text: #1c2630;
+        --page: #f6f4ee;
+        --muted: #5c6b78;
+        --border:#e3ded2;
+        --heading-font: 'Playfair Display', Georgia, serif;
+        --body-font: 'Inter', Arial, sans-serif;
+        --code-font: 'JetBrains Mono', monospace;
     }
     *{
-      margin:0;
-      padding:0;
-      boxsizing: border-box;
+        box-sizing: border-box;
     }
     html{
-      scroll-behavior: smooth;
-      scroll-padding-top: 100px;
+        scroll-behavior: smooth;
+        scroll-padding-top: 85px;
     }
+
     body{
-      margin:0;
-      padding:0;
-      background: var(--page);
-      color: var(--text);
-      font-family: var(--body-font);
+        margin: 0;
+        background: var(--page);
+        color: var(--text);
+        font-family: var(--body-font);
+        line-height: 1.6;
     }
+
+    h1, h2, h3, h4, p {
+        margin-top: 0;
+    }
+
+    h1, h2, h3 {
+        font-family: var(--font-heading);
+        font-weight: 700;
+        line-height: 1.25;
+    }
+
+    a {
+        color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 4px;
+    }
+
+    .container {
+        width: min(1080px, calc(100% - 40px));
+        margin: 0 auto;
+    }
+
+    /*Navigation Bar*/
+
     .website-header{
-      position: sticky;
-      top:0;
-      z-index:100;
-      backgroune:rgba(22, 35, 47, 0.97);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        position: sticky;
+        top:0;
+        z-index:10;
+        background:var(--navy);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
+
     .navi-container{
-      display:flex;
-      align-item:center;
-      justify content:space-between;
-      min-height: 80px;
-      gap:25px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        min-height: 70px;
+        gap:20px;
     }
+
     .personal-brand{
-      color: var(--white);
-      font-family: var(--heading-font);
-      font-size:1.15rem;
-      font-weight: 650;
-      text-decoration: none;
+        color: var(--white);
+        font-family: var(--heading-font);
+        font-size:1.15rem;
+        font-weight: 700;
+        text-decoration: none;
     }
+
     .personal-brand span{
-      color: var(--gold);
+        color: var(--gold);
     }
+
     .nav-links{
-      display:flex;
-      align-item:center;
-      gap:28px;
+        display:flex;
+        align-items:center;
+        gap:22px;
     }
+
     .nav-links a{
-      color: #cfd8de;
-      font-size:0.9 rem;
-      text-decoration: none;
+        color: #cfd8de;
+        font-size: 0.88rem;
+        font-weight: 500;
+        text-decoration: none;
+        transition: color 0.2s;
     }
-    .nav-links a:hover{
-      color: var(--gold);
+
+    .nav-links a:hover,
+    .footer-links a:hover {
+        color: var(--gold-light);
     }
-  </style>
-</head>
-<body>
-  <header class="website_header">
+
+    .nav-github {
+        padding: 8px 16px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 999px;
+        color: var(--white);
+        font-size: 0.82rem;
+        text-decoration: none;
+    }
+
+    .nav-github:hover {
+        border-color: var(--gold);
+        color: var(--gold-light);
+    }
+
+    .menu-toggle {
+        display: none;
+        padding: 8px 12px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 6px;
+        background: transparent;
+        color: var(--white);
+        font: inherit;
+        cursor: pointer;
+    }
+
+    /*Footer*/
+
+    .website-footer {
+        padding: 56px 0 30px;
+        background: var(--navy);
+        color: #cfd8de;
+    }
+
+    .footer-content {
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+    }
+
+    .footer-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 24px;
+    }
+
+    .site-footer h2 {
+        color: var(--white);
+        font-size: 1.4rem;
+    }
+
+    .footer-description {
+        max-width: 420px;
+        color: #9aa7b0;
+        font-size: 0.9rem;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .footer-links a {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        color: #cfd8de;
+        font-size: 0.86rem;
+        text-decoration: none;
+    }
+
+    .copyright {
+        color: #8694a0;
+        font-family: var(--code-font);
+        font-size: 0.75rem;
+    }
+
+
+    </style>
+    </head>
+    <body>
+    <header class="website_header">
     <div class="navi-container">
-      <a class="personal-brand" href="#manu-top">April<span>Soe Naing</span></a>
-      <nav class="nav-links" id="main navigation">
+        <a class="personal-brand" href="#menu-top">April<span>Soe Naing</span></a>
+        
+        <nav class="nav-links" id="main navigation" aria-label="Main navigation">
         <a href="#about">ABOUT</a>
         <a href="#projects">PROJECTS</a>
         <a href="#education">EDUCATION</a>
         <a href="#contact">CONTACT</a>
-      </nav>
+        </nav>
+        <a class="navi-github" href="https://github.com/AprilSN" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+            MENU
+        </button>
+
     </div>
-  </header>
-  <main>
-    
-  </main>
-  <footer>
-    
-  </footer>
-</body>
+    </header>
+    <main>
+
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+        <div class="container footer-content">
+            <div class="footer-row">
+                <div>
+                    <span class="eyebrow">
+                        Get in Touch
+                    </span>
+                    <h2>Let's Connect.</h2>
+
+                    <p class="footer-description">
+                        I'm interested in opportunities across Business Analysis, Data Analytics, Business Intelligence and Project Coordination.Feel free to get in touch to discuss opportunities or professional connections.
+                    </p>
+
+                </div>
+
+
+                <!-- Contact -->
+
+                <div class="footer-links">
+
+                    <a href="mailto:aprilsoenaing.786@gmail.com">
+                        Email
+                    </a>
+
+                    <a href="https://linkedin.com/in/april-soe-naing"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/AprilSN"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="copyright">
+
+                © 2026 April Soe Naing. All rights reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+    </body>
