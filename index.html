@@ -1,230 +1,334 @@
-    <!DOCTYPE html>
-    <html lang="en">
-
-    <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of April Soe Naing, showcasing skillsets for business and data anlysis, academic milestones accomplished across Business IT and project managments">
-    <title>April Soe Naing | Portfolio</title>
-    <!--Font styling for the Web Page-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <!--CSS styling for the Web Page-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of April Soe Naing, showcasing skillsets for business and data anlysis, academic milestones accomplished across Business IT and project managments">
+  <title>April Soe Naing | Portfolio</title>
+  <!--Font styling for the Web Page-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <!--CSS styling for the Web Page-->
     <style>
-    /*Color Theme Setting*/
-    :root{
-        --navy: #16232f;
-        --navy-light: #20323f;
-        --gold: #c3975a;
-        --gold-light: #e9d4ab;
-        --white:#ffffff;
-        --teal: #5f8f88;
-        --text: #1c2630;
-        --page: #f6f4ee;
-        --muted: #5c6b78;
-        --border:#e3ded2;
-        --heading-font: 'Playfair Display', Georgia, serif;
-        --body-font: 'Inter', Arial, sans-serif;
-        --code-font: 'JetBrains Mono', monospace;
-    }
+      /*Color Theme Setting*/
+      :root{
+          --navy: #16232f;
+          --navy-light: #20323f;
+          --gold: #c3975a;
+          --gold-light: #e9d4ab;
+          --white:#ffffff;
+          --teal: #5f8f88;
+          --text: #1c2630;
+          --page: #f6f4ee;
+          --muted: #5c6b78;
+          --border:#e3ded2;
+          --heading-font: 'Playfair Display', Georgia, serif;
+          --body-font: 'Inter', Arial, sans-serif;
+          --code-font: 'JetBrains Mono', monospace;
+      }
 
-    *{
-        box-sizing: border-box;
-    }
+      *{
+          box-sizing: border-box;
+      }
 
-    html{
-        scroll-behavior: smooth;
-        scroll-padding-top: 85px;
-    }
+      html{
+          scroll-behavior: smooth;
+          scroll-padding-top: 85px;
+      }
 
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--text);
-      font-family: var(--font-body);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--text);
+        font-family: var(--font-body);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
 
-    h1, h2, h3, h4, p {
-        margin-top: 0;
-    }
+      h1, h2, h3, h4, p {
+          margin-top: 0;
+      }
 
-    h1, h2, h3 {
-        font-family: var(--font-heading);
-        font-weight: 700;
-        line-height: 1.25;
-    }
+      h1, h2, h3 {
+          font-family: var(--font-heading);
+          font-weight: 700;
+          line-height: 1.25;
+      }
 
-    a {
-        color: inherit;
-    }
+      a {
+          color: inherit;
+      }
 
-    a:focus-visible,
-    button:focus-visible {
-        outline: 3px solid var(--gold);
-        outline-offset: 4px;
-    }
+      a:focus-visible,
+      button:focus-visible {
+          outline: 3px solid var(--gold);
+          outline-offset: 4px;
+      }
 
-    .skip-link {
-      position: absolute;
-      top: -50px;
-      left: 16px;
-      z-index: 20;
-      padding: 10px 14px;
-      background: var(--white);
-      color: var(--navy);
-      text-decoration: none;
-    }
+      .skip-link {
+        position: absolute;
+        top: -50px;
+        left: 16px;
+        z-index: 20;
+        padding: 10px 14px;
+        background: var(--white);
+        color: var(--navy);
+        text-decoration: none;
+      }
 
-    .skip-link:focus {
-      top: 12px;
-    }
+      .skip-link:focus {
+        top: 12px;
+      }
 
-    .container {
-      width: min(1080px, calc(100% - 40px));
-      margin: 0 auto;
-    }
+      .container {
+        width: min(1080px, calc(100% - 40px));
+        margin: 0 auto;
+      }
 
-    /*Navigation Bar*/
+      /*Navigation Bar*/
 
-    .website-header{
-    	position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(22, 35, 47, 0.97);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(10px);
-    }
+      .website-header{
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: rgba(22, 35, 47, 0.97);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+      }
 
-    .navi-container{
+      .navi-container{
         display:flex;
         align-items:center;
         justify-content:space-between;
         min-height: 70px;
         gap:20px;
-    }
+      }
 
-    .personal-brand{
-        color: #071f17;
+      .personal-brand{
+        color: var(--white);
         font-family: var(--heading-font);
         font-size:1.15rem;
         font-weight: 700;
         text-decoration: none;
-		white-space: nowrap;
-    }
+        white-space: nowrap;
+      }
 
-    .personal-brand span{
-        color: var(--gold);
-    }
+      .personal-brand span{
+          color: var(--gold);
+      }
 
-    .nav-links{
-        display:flex;
-        align-items:center;
-        gap:22px;
-    }
+      .nav-links{
+          display:flex;
+          align-items:center;
+          gap:22px;
+      }
 
-    .nav-links a{
-        color: #2e2e2e;
-        font-size: 0.88rem;
-        font-weight: 500;
-        text-decoration: none;
-		transition: color 0.2s ease;
-	}
+      .nav-links a{
+          color: #cfd8de;
+          font-size: 0.88rem;
+          font-weight: 500;
+          text-decoration: none;
+      transition: color 0.2s ease;
+      }
 
-    .nav-links a:hover,
-    .footer-links a:hover {
-        color: var(--gold-light);
-    }
+      .nav-links a:hover,
+      .footer-links a:hover {
+          color: var(--gold-light);
+      }
 
-    .nav-github {
+      .navi-github {
         padding: 8px 16px;
         border: 1px solid rgba(255, 255, 255, 0.3);
         border-radius: 999px;
         color: var(--white);
         font-size: 0.82rem;
         text-decoration: none;
-		white-space: nowrap;
-    }
+        white-space: nowrap;
+      }
 
-    .nav-github:hover {
+      .navi-github:hover {
+          border-color: var(--gold);
+          color: var(--gold-light);
+      }
+
+      .menu-toggle {
+          display: none;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, 0.3);
+          border-radius: 6px;
+          background: transparent;
+          color: var(--white);
+          font: inherit;
+          cursor: pointer;
+      }
+
+      /*Main Content*/
+      /*Intro Banner*/
+      .intro-banner {
+        padding: 76px 0;
+        background:
+        radial-gradient(1100px 420px at 85% -10%, rgba(195, 151, 90, 0.18), transparent 60%),
+        linear-gradient(180deg, var(--navy), var(--navy-light));
+        color: var(--white);
+      }
+
+      .intro-content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+      }
+
+      .intro-name {
+        color: var(--gold-light);
+        font-family: var(--font-code);
+        font-size: 0.78rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .intro-banner h1 {
+        margin: 0;
+        color: #fdfbf6;
+        font-size: clamp(2.5rem, 6vw, 4.2rem);
+      }
+
+      .intro-banner h1 span {
+        color: var(--gold);
+      }
+
+      .job-roles {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 0;
+        color: #cfd8de;
+        font-family: var(--font-code);
+        font-size: 0.9rem;
+      }
+
+      .job-roles span:not(:last-child)::after {
+        margin: 0 12px;
+        color: var(--gold);
+        content: '|';
+      }
+
+      .intro-brief {
+        max-width: 660px;
+        margin: 0;
+        color: #c4cdd3;
+        font-size: 1.05rem;
+      }
+
+      .contact-info,
+      .intro-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .contact-info span {
+        padding: 8px 13px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.06);
+        color: #dbe2e6;
+        font-family: var(--font-code);
+        font-size: 0.76rem;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 22px;
+        border: 1px solid transparent;
+        border-radius: 8px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      }
+
+      .button-project {
+        background: var(--gold);
+        color: #1c1304;
+      }
+
+      .button-project:hover {
+        background: #d3a568;
+      }
+
+      .button-contact {
+        border-color: rgba(255, 255, 255, 0.3);
+        color: var(--white);
+      }
+
+      .button-contact:hover {
         border-color: var(--gold);
         color: var(--gold-light);
-    }
+      }
 
-    .menu-toggle {
-        display: none;
-        padding: 8px 12px;
-        border: 1px solid rgba(255, 255, 255, 0.3);
-        border-radius: 6px;
-        background: transparent;
+      /*Footer*/
+
+      .website-footer {
+          padding: 56px 0 30px;
+          background: var(--navy);
+          color: #cfd8de;
+      }
+
+      .footer-content {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      .footer-content h2 {
+        margin-bottom: 8px;
         color: var(--white);
-        font: inherit;
-        cursor: pointer;
-    }
+        font-size: 1.4rem;
+      }
 
-    /*Footer*/
+      .footer-intro {
+        max-width: 440px;
+        margin: 0;
+        color: #9aa7b0;
+        font-size: 0.92rem;
+      }
 
-    .website-footer {
-        padding: 56px 0 30px;
-        background: var(--navy);
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px 18px;
+      }
+
+      .footer-links a {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
         color: #cfd8de;
-    }
+        font-size: 0.86rem;
+        text-decoration: none;
+      }
 
-    .footer-content {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 28px;
-    }
-
-    .footer-content h2 {
-      margin-bottom: 8px;
-      color: var(--white);
-      font-size: 1.4rem;
-    }
-
-    .footer-intro {
-      max-width: 440px;
-      margin: 0;
-      color: #9aa7b0;
-      font-size: 0.92rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 18px;
-    }
-
-    .footer-links a {
-      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-      color: #cfd8de;
-      font-size: 0.86rem;
-      text-decoration: none;
-    }
-
-    .copyright {
-      margin: 30px 0 0;
-      color: #8694a0;
-      font-family: var(--font-code);
-      font-size: 0.72rem;
-    }
-
-
+      .copyright {
+        margin: 30px 0 0;
+        color: #8694a0;
+        font-family: var(--font-code);
+        font-size: 0.72rem;
+      }
     </style>
-    </head>
-    <body>
-		  <a class="skip-link" href="#main-content">Skip to content</a>
+  </head>
 
-    <header class="website_header">
-    <div class="container navi-container">
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="website-header">
+      <div class="container navi-container">
         <a class="personal-brand" href="#menu-top"> April <span>Soe Naing</span></a>
-        
-		<button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
-            MENU
+          
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          MENU
         </button>
 
         <nav class="nav-links" id="main navigation" aria-label="Main navigation">
@@ -233,34 +337,89 @@
         <a href="#education">EDUCATION</a>
         <a href="#contact">CONTACT</a>
         </nav>
+
         <a class="navi-github" href="https://github.com/AprilSN" target="_blank" rel="noopener noreferrer">GitHub</a>
-
-    </div>
+      </div>
     </header>
-    <main>
+    <main id="main-content">
+      <section class="intro-banner" id="top">
+        <div class="container intro-content">
+          <span class="intro-name">Portfolio</span>
+          <h1>April <span>Soe Naing</span></h1>
 
+          <div class="job-roles" aria-label="Professional interests">
+            <span>Business Analyst</span>
+            <span>Data Analyst</span>
+            <span>BI Analyst</span>
+            <span>Project Coordinator</span>
+          </div>
+
+          <p class="intro-brief">
+            I'm a First-Class BSc graduate from Oxford Brookes, and I like turning messy data into dashboards,
+            systems and plans that people can actually use. This page covers the BI, data analysis, database
+            and project management work I've built so far.
+          </p>
+
+          <div class="contact-info">
+            <span>Oxfordshire, UK</span>
+            <span>aprilsoenaing.786@gmail.com</span>
+            <span>+44 7436 140887</span>
+            <span>Graduate Visa | Valid until July 2028</span>
+          </div>
+
+          <div class="intro-buttons">
+            <a class="button button-project" href="#projects">View projects</a>
+            <a class="button button-contact" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="container">
+          <h1>About Me</h1>
+          <p>Hello! I'm April Soe Naing, a passionate Business and Data Analyst with a strong background in Business IT and Project Management. I thrive on turning data into actionable insights and driving business success through informed decision-making.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="container">
+          <h2>Projects</h2>
+          <p>Here are some of the projects I've worked on that showcase my skills in data analysis, business intelligence, and project coordination.</p>
+          <!-- Add project details here -->
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="container">
+          <h2>Education</h2>
+          <p>I have completed my studies in Business IT and Project Management, equipping me with the knowledge and skills necessary to excel in analytical roles.</p>
+          <!-- Add education details here -->
+        </div>
+      </section>
     </main>
+
     <!-- Footer -->
     <footer class="website-footer" id="contact">
-    <div class="container">
-      <div class="footer-content">
-        <div>
-          <h2>Let's talk.</h2>
-          <p class="footer-intro">
-            I'm interested in Business Analyst, Data Analyst, BI Analyst and Project Coordinator opportunities
-            across the UK. I currently hold a Graduate visa with the right to work until July 2028.
-          </p>
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h2>Let's talk.</h2>
+            <p class="footer-intro">
+              I'm interested in Business Analyst, Data Analyst, BI Analyst and Project Coordinator opportunities
+              across the UK. I currently hold a Graduate visa with the right to work until July 2028.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <a href="mailto:aprilsoenaing.786@gmail.com">Email</a>
+            <a href="tel:+447436140887">Phone</a>
+            <a href="https://linkedin.com/in/april-soe-naing" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/AprilSN" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
         </div>
 
-        <div class="footer-links">
-          <a href="mailto:aprilsoenaing.786@gmail.com">Email</a>
-          <a href="tel:+447436140887">Phone</a>
-          <a href="https://linkedin.com/in/april-soe-naing" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com/AprilSN" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
+        <p class="copyright">© 2026 April Soe Naing | United Kingdom</p>
       </div>
-
-      <p class="copyright">© 2026 April Soe Naing | United Kingdom</p>
-    </div>
-  </footer>
-    </body>
+    </footer>
+  </body>
+</html>
