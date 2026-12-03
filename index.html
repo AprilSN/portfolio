@@ -299,7 +299,8 @@
 
       .about-summary {
         margin-bottom: 0;
-        font-size: 1.2rem;
+        font-size: 1.05rem;
+        line-height: 2;
         text-align: justify;
       }
 
@@ -339,217 +340,268 @@
       /*Project Section*/
 
       .projects-section {
-      background: var(--white);
-    }
+        background: var(--white);
+      }
 
-    .section-heading h2 {
-      margin-bottom: 12px;
-      font-size: clamp(1.7rem, 3vw, 2.2rem);
-    }
+      .section-heading h2 {
+        margin-bottom: 12px;
+        font-size: clamp(1.7rem, 3vw, 2.2rem);
+      }
 
-    .section-heading p {
-      margin-bottom: 0;
-      color: var(--muted);
-    }
+      .section-heading p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
 
-    .capstone-project {
-      display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      overflow: hidden;
-      margin-bottom: 44px;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: var(--white);
-    }
+      .capstone-project {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr;
+        overflow: hidden;
+        margin-bottom: 44px;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        background: var(--white);
+      }
 
-    .capstone-content {
-      padding: 34px;
-    }
+      .capstone-content {
+        padding: 34px;
+      }
 
-    .project-title {
-      display: inline-block;
-      margin-bottom: 14px;
-      padding: 4px 10px;
-      border-radius: 5px;
-      background: rgba(195, 151, 90, 0.14);
-      color: #9a713e;
-      font-family: var(--font-code);
-      font-size: 0.68rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
+      .project-title {
+        display: inline-block;
+        margin-bottom: 14px;
+        padding: 4px 10px;
+        border-radius: 5px;
+        background: rgba(195, 151, 90, 0.14);
+        color: #9a713e;
+        font-family: var(--font-code);
+        font-size: 0.68rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
 
-    .capstone-content h3 {
-      margin-bottom: 12px;
-      font-size: 1.5rem;
-    }
+      .capstone-content h3 {
+        margin-bottom: 12px;
+        font-size: 1.5rem;
+      }
 
-    .capstone-content p,
-    .project-card p,
-    .case-card p {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
+      .capstone-content p,
+      .project-card p,
+      .case-card p {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
 
-    .capstone-content p {
-      margin-bottom: 18px;
-    }
+      .capstone-content p {
+        margin-bottom: 18px;
+      }
 
-    .capstone-visual {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 34px;
-      background: linear-gradient(145deg, var(--navy), var(--navy-light));
-      color: var(--white);
-    }
+      .capstone-visual {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 34px;
+        background: linear-gradient(145deg, var(--navy), var(--navy-light));
+        color: var(--white);
+      }
 
-    .visual-label {
-      color: var(--gold-light);
-      font-family: var(--font-code);
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
+      .visual-label {
+        color: var(--gold-light);
+        font-family: var(--font-code);
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
 
-    .domain-list {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      margin: 14px 0 0;
-      padding-left: 20px;
-      color: #c4cdd3;
-      font-size: 0.84rem;
-    }
+      .domain-list {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        margin: 14px 0 0;
+        padding-left: 20px;
+        color: #c4cdd3;
+        font-size: 0.84rem;
+      }
 
-    .capstone-date {
-      margin: 0;
-      color: #fdfbf6;
-      font-family: var(--font-heading);
-      font-size: 1.45rem;
-    }
+      .capstone-date {
+        margin: 0;
+        color: #fdfbf6;
+        font-family: var(--font-heading);
+        font-size: 1.45rem;
+      }
 
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 20px;
-    }
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin-bottom: 20px;
+      }
 
-    .tag {
-      padding: 4px 9px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: var(--paper);
-      color: var(--muted);
-      font-family: var(--font-code);
-      font-size: 0.72rem;
-    }
+      .tag {
+        padding: 4px 9px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        background: var(--paper);
+        color: var(--muted);
+        font-family: var(--font-code);
+        font-size: 0.72rem;
+      }
 
-    .project-link {
-      display: inline-block;
-      border-bottom: 1px solid var(--gold);
-      color: var(--navy-light);
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-    }
+      .project-link {
+        display: inline-block;
+        border-bottom: 1px solid var(--gold);
+        color: var(--navy-light);
+        font-size: 0.88rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
 
-    .project-link:hover {
-      color: #9a713e;
-    }
+      .project-link:hover {
+        color: #9a713e;
+      }
 
-    .project-content {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
+      .project-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
 
-    .project-card {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 12px;
-      min-width: 0;
-      padding: 24px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--white);
-    }
+      .project-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        min-width: 0;
+        padding: 24px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        background: var(--white);
+      }
 
-    .project-description {
-      width: 40px;
-      height: 4px;
-      border-radius: 3px;
-      background: var(--gold);
-    }
+      .project-description {
+        width: 40px;
+        height: 4px;
+        border-radius: 3px;
+        background: var(--gold);
+      }
 
-    .project-card h3 {
-      margin: 0;
-      font-family: var(--font-heading);
-      font-size: 1.05rem;
-    }
+      .project-card h3 {
+        margin: 0;
+        font-family: var(--font-heading);
+        font-size: 1.05rem;
+      }
 
-    .project-card p {
-      flex: 1;
-      margin: 0;
-    }
+      .project-card p {
+        flex: 1;
+        margin: 0;
+      }
 
-    .project-card .tag-list {
-      margin: 0;
-    }
+      .project-card .tag-list {
+        margin: 0;
+      }
 
-    .subheading {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 10px 14px;
-      margin: 56px 0 24px;
-    }
+      .subheading {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 10px 14px;
+        margin: 56px 0 24px;
+      }
 
-    .subheading h3 {
-      margin: 0;
-      font-size: 1.25rem;
-    }
+      .subheading h3 {
+        margin: 0;
+        font-size: 1.25rem;
+      }
 
-    .subheading p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
+      .subheading p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
 
-    .case-content {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
+      .case-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
 
-    .case-card {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 24px;
-      border: 1px dashed var(--border);
-      border-radius: 12px;
-      background: var(--paper);
-    }
+      .case-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 24px;
+        border: 1px dashed var(--border);
+        border-radius: 12px;
+        background: var(--paper);
+      }
 
-    .case-card .project-label {
-      margin-bottom: 0;
-      background: rgba(95, 143, 136, 0.14);
-      color: var(--teal);
-    }
+      .case-card .project-label {
+        margin-bottom: 0;
+        background: rgba(95, 143, 136, 0.14);
+        color: var(--teal);
+      }
 
-    .case-card h4 {
-      margin: 0;
-      font-size: 1.05rem;
-    }
+      .case-card h4 {
+        margin: 0;
+        font-size: 1.05rem;
+      }
 
-    .case-card p {
-      margin: 0;
-    }
+      .case-card p {
+        margin: 0;
+      }
+
+      /*Education Section*/
+
+      .timeline {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        margin-left: 6px;
+        padding-left: 28px;
+        border-left: 2px solid var(--border);
+      }
+
+      .timeline-item {
+        position: relative;
+      }
+
+      .timeline-item::before {
+        position: absolute;
+        top: 4px;
+        left: -35px;
+        width: 11px;
+        height: 11px;
+        border: 2px solid var(--paper);
+        border-radius: 50%;
+        background: var(--gold);
+        box-shadow: 0 0 0 2px var(--gold);
+        content: '';
+      }
+
+      .timeline-date {
+        color: var(--muted);
+        font-family: var(--font-code);
+        font-size: 0.76rem;
+      }
+
+      .timeline-item h3 {
+        margin: 5px 0 2px;
+        font-size: 1.08rem;
+      }
+
+      .timeline-place,
+      .timeline-detail {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      .timeline-detail {
+        margin-top: 6px;
+        font-size: 0.84rem;
+      }
 
       /*Footer*/
 
@@ -663,12 +715,12 @@
             <span class="eyebrow">About</span>
             <h2 class="about-title">Grounded in data, built for delivery</h2>
             <p class="about-summary">
-              I'm a Business and Data Analyst with a First Class Honours BSc in Information Technology for Business
-              (GPA 3.94) from Oxford Brookes University, built on a solid base in software engineering, data analytics
-              and project management. <br> I was recognised as a Global Top 3 NCC Level 5 High Score Achiever worldwide.
+              I'm a passionate Business and Data Analyst with a First-Class Honours BSc in Information Technology for Business
+              (GPA 3.94) from Oxford Brookes University, and a strong foundation in software engineering, data analytics, 
+              and project management. I was recognised as a Global Top 3 NCC Level 5 High Score Achiever worldwide. <br>
               I work across SQL, Power BI, Python, R and Excel, and I've picked up commercial instincts from earlier
               roles in market research, sales and digital marketing. What I care about most is turning complicated
-              data into insight people can actually act on.
+              data into actionable insights people can actually act on to derive business success through informed decision-making.
             </p>
           </div>
 
@@ -718,174 +770,209 @@
       </section>
 
       <section class="projects-section" id="projects">
-      <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">Selected Work</span>
-          <h2>Projects &amp; Case Studies</h2>
-          <p>
-            A selection of projects across BI, data analysis, databases, software development and project management.
-            Each repository contains further details about the work.
-          </p>
-        </div>
-
-        <article class="capstone-project">
-          <div class="capstone-content">
-            <span class="project-title">Capstone | Flagship Project</span>
-            <h3>ARDTF – Data-Driven Digital Transformation</h3>
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Selected Work</span>
+            <h2>Projects &amp; Case Studies</h2>
             <p>
-              My BSc final-year project: a framework for digital transformation in automotive retail, built as a
-              working 7-page BI dashboard. I brought together 14 real datasets (SMMT, ONS, World Bank, IEA, DESNZ
-              and S&amp;P Global) covering market trends, supply chains, macroeconomics and digital maturity,
-              including a UK vs Myanmar comparison using hypothesis testing and regression.
+              A selection of projects across BI, data analysis, databases, software development and project management.
+              Each repository contains further details about the work.
             </p>
-            <div class="tag-list">
-              <span class="tag">Python</span>
-              <span class="tag">Streamlit</span>
-              <span class="tag">Plotly</span>
-              <span class="tag">Pandas</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/ardtf-digital-transformation" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </div>
 
-          <div class="capstone-visual">
-            <div>
-              <span class="visual-label">6 Analytical Domains</span>
-              <ul class="domain-list">
-                <li>Market overview</li>
-                <li>Supply chain</li>
-                <li>Global markets</li>
-                <li>Digital maturity (UK vs Myanmar)</li>
-                <li>Macroeconomic</li>
-                <li>Environment</li>
-              </ul>
+          <article class="capstone-project">
+            <div class="capstone-content">
+              <span class="project-title">Capstone | Flagship Project</span>
+              <h3>ARDTF – Data-Driven Digital Transformation</h3>
+              <p>
+                My BSc final-year project: a framework for digital transformation in automotive retail, built as a
+                working 7-page BI dashboard. I brought together 14 real datasets (SMMT, ONS, World Bank, IEA, DESNZ
+                and S&amp;P Global) covering market trends, supply chains, macroeconomics and digital maturity,
+                including a UK vs Myanmar comparison using hypothesis testing and regression.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">Plotly</span>
+                <span class="tag">Pandas</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/ardtf-digital-transformation" target="_blank" rel="noopener noreferrer">View repository ↗</a>
             </div>
-            <p class="capstone-date">BSc final-year project, 2025–2026</p>
+
+            <div class="capstone-visual">
+              <div>
+                <span class="visual-label">6 Analytical Domains</span>
+                <ul class="domain-list">
+                  <li>Market overview</li>
+                  <li>Supply chain</li>
+                  <li>Global markets</li>
+                  <li>Digital maturity (UK vs Myanmar)</li>
+                  <li>Macroeconomic</li>
+                  <li>Environment</li>
+                </ul>
+              </div>
+              <p class="capstone-date">BSc final-year project, 2025–2026</p>
+            </div>
+          </article>
+
+          <div class="project-content">
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>EV Charging Infrastructure Analysis</h3>
+              <p>How public EV charging infrastructure grew worldwide between 2010 and 2024, using IEA data and an interactive chart comparing countries.</p>
+              <div class="tag-list">
+                <span class="tag">R</span>
+                <span class="tag">ggplot2</span>
+                <span class="tag">Plotly</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/ev-charging-infrastructure-analysis" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>Life Expectancy Analysis</h3>
+              <p>Cleaning, exploring and modelling a global life-expectancy dataset in R, from raw data to a regression model.</p>
+              <div class="tag-list">
+                <span class="tag">R</span>
+                <span class="tag">Statistics</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/life-expectancy-analysis" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>Hotel Aurora Booking DBMS</h3>
+              <p>A relational database and ERD for managing hotel reservations and bookings.</p>
+              <div class="tag-list">
+                <span class="tag">MySQL</span>
+                <span class="tag">SQL</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/hotel-aurora-booking-dbms" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>Oasis BookCellar DBMS</h3>
+              <p>A database for an online bookshop, built from the business case through to the final schema.</p>
+              <div class="tag-list">
+                <span class="tag">SQLite</span>
+                <span class="tag">SQL</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/oasis-bookcellar-dbms" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>HRMS</h3>
+              <p>A desktop HR system for managing employee records.</p>
+              <div class="tag-list">
+                <span class="tag">C#</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/hrms" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>Cinema Ticket Sales</h3>
+              <p>A cinema booking system covering seat selection and ticket sales.</p>
+              <div class="tag-list">
+                <span class="tag">Java</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/cinema-ticket-sales" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>SafeNet Pro</h3>
+              <p>A full-stack website teaching parents and teenagers about staying safe on social media.</p>
+              <div class="tag-list">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/safe-net-pro-edu-website" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
+
+            <article class="project-card">
+              <span class="project-description"></span>
+              <h3>Nature Adventure – Camping UI</h3>
+              <p>UI design for a camping and outdoor-gear online shop.</p>
+              <div class="tag-list">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <a class="project-link" href="https://github.com/AprilSN/nature-adventure-camping-website" target="_blank" rel="noopener noreferrer">View repository</a>
+            </article>
           </div>
-        </article>
 
-        <div class="project-content">
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>EV Charging Infrastructure Analysis</h3>
-            <p>How public EV charging infrastructure grew worldwide between 2010 and 2024, using IEA data and an interactive chart comparing countries.</p>
-            <div class="tag-list">
-              <span class="tag">R</span>
-              <span class="tag">ggplot2</span>
-              <span class="tag">Plotly</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/ev-charging-infrastructure-analysis" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
+          <div class="subheading">
+            <h3>Case studies &amp; design work</h3>
+            <p>Coursework focused on analysis, design or planning rather than software development.</p>
+          </div>
 
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>Life Expectancy Analysis</h3>
-            <p>Cleaning, exploring and modelling a global life-expectancy dataset in R, from raw data to a regression model.</p>
-            <div class="tag-list">
-              <span class="tag">R</span>
-              <span class="tag">Statistics</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/life-expectancy-analysis" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
+          <div class="case-content">
+            <article class="case-card">
+              <span class="project-label">Project management</span>
+              <h4>ADDC Solutions – PM Case Study</h4>
+              <p>A project management plan for a £494k, 52-week software programme: WBS, RACI matrix, risk register, critical path, Earned Value Analysis and a recovery plan following a modelled schedule slip.</p>
+              <a class="project-link" href="" target="_blank" rel="noopener noreferrer">Read the case study</a>
+            </article>
 
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>Hotel Aurora Booking DBMS</h3>
-            <p>A relational database and ERD for managing hotel reservations and bookings.</p>
-            <div class="tag-list">
-              <span class="tag">MySQL</span>
-              <span class="tag">SQL</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/hotel-aurora-booking-dbms" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
+            <article class="case-card">
+              <span class="project-label">Network design</span>
+              <h4>CN Network Design</h4>
+              <p>Coursework designing a network's logical topology for a multi-site organisation, with scalability, segmentation and security in mind.</p>
+            </article>
 
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>Oasis BookCellar DBMS</h3>
-            <p>A database for an online bookshop, built from the business case through to the final schema.</p>
-            <div class="tag-list">
-              <span class="tag">SQLite</span>
-              <span class="tag">SQL</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/oasis-bookcellar-dbms" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>HRMS</h3>
-            <p>A desktop HR system for managing employee records.</p>
-            <div class="tag-list">
-              <span class="tag">C#</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/hrms" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>Cinema Ticket Sales</h3>
-            <p>A cinema booking system covering seat selection and ticket sales.</p>
-            <div class="tag-list">
-              <span class="tag">Java</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/cinema-ticket-sales" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>SafeNet Pro</h3>
-            <p>A full-stack website teaching parents and teenagers about staying safe on social media.</p>
-            <div class="tag-list">
-              <span class="tag">PHP</span>
-              <span class="tag">MySQL</span>
-              <span class="tag">JavaScript</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/safe-net-pro-edu-website" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
-
-          <article class="project-card">
-            <span class="project-description"></span>
-            <h3>Nature Adventure – Camping UI</h3>
-            <p>UI design for a camping and outdoor-gear online shop.</p>
-            <div class="tag-list">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-            </div>
-            <a class="project-link" href="https://github.com/AprilSN/nature-adventure-camping-website" target="_blank" rel="noopener noreferrer">View repository</a>
-          </article>
+            <article class="case-card">
+              <span class="project-label">UI/UX</span>
+              <h4>Delivery Tracking App – Prototype</h4>
+              <p>A group project designing a delivery-tracking app in Figma, from user journeys through to an interactive prototype.</p>
+            </article>
+          </div>
         </div>
-
-        <div class="subheading">
-          <h3>Case studies &amp; design work</h3>
-          <p>Coursework focused on analysis, design or planning rather than software development.</p>
-        </div>
-
-        <div class="case-content">
-          <article class="case-card">
-            <span class="project-label">Project management</span>
-            <h4>ADDC Solutions – PM Case Study</h4>
-            <p>A project management plan for a £494k, 52-week software programme: WBS, RACI matrix, risk register, critical path, Earned Value Analysis and a recovery plan following a modelled schedule slip.</p>
-            <a class="project-link" href="https://claude.ai/code/artifact/fb4440e4-5ffd-4671-89f4-286110988840" target="_blank" rel="noopener noreferrer">Read the case study</a>
-          </article>
-
-          <article class="case-card">
-            <span class="project-label">Network design</span>
-            <h4>CN Network Design</h4>
-            <p>Coursework designing a network's logical topology for a multi-site organisation, with scalability, segmentation and security in mind.</p>
-          </article>
-
-          <article class="case-card">
-            <span class="project-label">UI/UX</span>
-            <h4>Delivery Tracking App – Prototype</h4>
-            <p>A group project designing a delivery-tracking app in Figma, from user journeys through to an interactive prototype.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+      </section>
 
       <section id="education">
         <div class="container">
-          <h2>Education</h2>
-          <p>I have completed my studies in Business IT and Project Management, equipping me with the knowledge and skills necessary to excel in analytical roles.</p>
-          <!-- Add education details here -->
+          <div class="section-heading">
+            <span class="eyebrow">Background</span>
+            <h2>Education</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-date">2025–2026</span>
+              <h3>BSc (Hons) Information Technology for Business</h3>
+              <p class="timeline-place">Oxford Brookes University | First Class Honours | GPA 3.94/4</p>
+              <p class="timeline-detail">Modules: Foundations of Data Analytics (A+) | Software Project Management (A+) | Cloud Computing &amp; IoT (A+) | Business at the Cutting Edge (A)</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-date">2024–2025</span>
+              <h3>ICM Professional Diploma – Business Management with Project Management</h3>
+              <p class="timeline-place">Institute of Commercial Management, UK | All Distinctions</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-date">2023–2024</span>
+              <h3>NCC Level 5 Diploma – Computing with Business Management</h3>
+              <p class="timeline-place">Strategy First International College / NCC Education | Distinctions | 84% | Global Top 3</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-date">2022–2023</span>
+              <h3>NCC Level 4 Diploma – Computing with Business Management</h3>
+              <p class="timeline-place">Strategy First International College / NCC Education | Distinctions | 80%</p>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-date">2017–2020</span>
+              <h3>Computer Science studies</h3>
+              <p class="timeline-place">Yangon University, Myanmar | GPA 4.7/5</p>
+              <p class="timeline-detail">Studies interrupted by the COVID-19 pandemic and the events of 2021.</p>
+            </article>
+          </div>
         </div>
       </section>
     </main>
